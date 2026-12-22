@@ -6,7 +6,12 @@
   /* net P&L per UTC day from the closed-trade history (real data only) */
   Q.dailyPnl = function (n) {
     var h = Q.S.hist || [], today = Math.floor(Q.now() / 86400), map = {}, out = [], i;
-    h.forEach(function (t) { if (t.closed) { var k = Math.floor(t.closed / 86400); map[k] = (map[k] || 0) + t.pnl; } });
+    h.forEach(function (t) {
+      var closed = Number(t && t.closed), pnl = Number(t && t.pnl);
+      if (!isFinite(closed) || closed <= 0 || !isFinite(pnl)) return;
+      var k = Math.floor(closed / 86400);
+      map[k] = (map[k] || 0) + pnl;
+    });
     for (i = n - 1; i >= 0; i--) {
       var d = today - i;
       out.push({ v: map[d] || 0, has: map[d] != null, day: d,
