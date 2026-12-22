@@ -41,7 +41,7 @@
       levels = '<div class="mu" style="font-size:12px;margin-top:8px">' + Q.esc(Q.t("levels_note")) + "</div>";
     }
     return '<div class="sg' + (open ? " open" : "") + '"><button class="sg-top" data-act="sgx" data-v="' + Q.esc(key) + '" aria-expanded="' + open + '"><span class="coin ico">' + sym.slice(0, 3) + '</span><span class="m" style="flex:1;min-width:0"><b>' + sym +
-      ' <span class="tag ' + k + '">' + Q.esc(d.action) + '</span></b><small class="mu">' + Q.esc(d.source) + " &middot; " + Q.ago(d.t) + " " + Q.t("ago") + '</small></span><span class="e num" style="text-align:end"><b>' + Q.n(d.score, 0) +
+      ' <span class="tag ' + k + '">' + Q.esc(d.action) + '</span></b><small class="mu">' + Q.esc(d.source) + " &middot; " + Q.ago(d.t) + '</small></span><span class="e num" style="text-align:end"><b>' + Q.n(d.score, 0) +
       '</b><small class="mu" style="display:block">' + Q.t("score") + "</small></span>" + '<span class="chev">' + Q.icon("chev") + "</span></button>" +
       '<div style="margin-top:8px">' + status + "</div>" + levels +
       '<div class="sg-d"><b>' + Q.t("why") + "</b><br>" + Q.esc(d.reason || "-") + (p ? "<br><b>" + Q.t("strategy") + ":</b> " + Q.esc(p.strategy || "-") + (p.regime ? " &middot; <b>" + Q.t("regime") + ":</b> " + Q.esc(p.regime) : "") : "") + "</div></div>";
