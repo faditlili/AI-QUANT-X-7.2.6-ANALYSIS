@@ -65,17 +65,17 @@
       if (key === "IDLE") return { text: ar ? "في وضع الانتظار" : "Standby", cls: "mu", pulse: false, raw: value };
       if (key === "WAITING" || key === "QUEUED") return { text: ar ? "بانتظار المراجعة" : "Waiting for review", cls: "off", pulse: true, raw: value };
       if (key === "LOADING" || key === "INITIALIZING") return { text: ar ? "جارٍ تحميل المراجع" : "Loading reviewer", cls: "off", pulse: true, raw: value };
-      if (key === "REVIEWING" || key === "GENERATING" || key === "RUNNING") return { text: ar ? "يراجع الآن" : "Reviewing now", cls: "on", pulse: true, raw: value };
+      if (key === "REVIEWING" || key === "GENERATING") return { text: ar ? "يراجع الآن" : "Reviewing now", cls: "on", pulse: true, raw: value };
       if (key === "COMPLETE" || key === "COMPLETED") return { text: ar ? "اكتملت المراجعة" : "Review complete", cls: "on", pulse: false, raw: value };
       if (key === "DEFERRED") return { text: ar ? "مؤجل لحماية الذاكرة" : "Deferred (memory)", cls: "off", pulse: false, raw: value };
       if (key === "UNAVAILABLE" || key === "NOT_INSTALLED") return { text: ar ? "غير متاح" : "Unavailable", cls: "bad", pulse: false, raw: value };
       if (key === "ERROR" || key === "FAILED") return { text: ar ? "خطأ في المراجع" : "Reviewer error", cls: "bad", pulse: false, raw: value };
       return { text: value === "UNKNOWN" ? (ar ? "الحالة غير معروفة" : "Status unknown") : value, cls: "mu", pulse: false, raw: value };
     }
-    if (/GENERATING|INFERENCE|RUNNING|ACTIVE/.test(key)) return { text: ar ? "يولّد الآن" : "Generating", cls: "on", pulse: true, raw: value };
+    if (/GENERATING|INFERENCE/.test(key)) return { text: ar ? "يولّد الآن" : "Generating", cls: "on", pulse: true, raw: value };
+    if (/^(READY|LOADED|RUNNING|ACTIVE)$/.test(key)) return { text: ar ? "نشط وجاهز" : "Active / ready", cls: "on", pulse: false, raw: value };
     if (/STOPPING|CANCELLING|CANCELING/.test(key)) return { text: ar ? "جارٍ الإيقاف" : "Stopping", cls: "off", pulse: true, raw: value };
     if (/LOADING|INITIALIZ|PREPAR|VERIFYING|DOWNLOADING|IMPORTING/.test(key)) return { text: ar ? "جارٍ التحميل والتهيئة" : "Loading / preparing", cls: "off", pulse: true, raw: value };
-    if (/^(READY|LOADED)$/.test(key)) return { text: ar ? "جاهز" : "Ready", cls: "on", pulse: false, raw: value };
     if (/NOT[_ -]?LOADED|UNLOADED|NOT[_ -]?READY|MISSING|NOT_INSTALLED/.test(key)) return { text: ar ? "غير محمّل" : "Not loaded", cls: "off", pulse: false, raw: value };
     if (/ERROR|FAIL|NOT_FOUND|UNAVAILABLE/.test(key)) return { text: ar ? "غير متاح" : "Unavailable", cls: "bad", pulse: false, raw: value };
     if (loaded) return { text: ar ? "محمّل — الحالة غير مؤكدة" : "Loaded · state unconfirmed", cls: "off", pulse: false, raw: value };
