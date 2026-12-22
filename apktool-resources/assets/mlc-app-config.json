@@ -1,0 +1,9 @@
+{
+  "model_list": [
+    {
+      "model_id": "qwen3-0.6b-q4f16_1",
+      "model_lib": "qwen3_0_6b_q4f16_1",
+      "model_url": "HF://mlc-ai/Qwen3-0.6B-q4f16_1-MLC"
+    }
+  ]
+}

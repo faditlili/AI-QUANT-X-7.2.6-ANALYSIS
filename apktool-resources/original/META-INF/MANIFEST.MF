@@ -1,0 +1,635 @@
+Manifest-Version: 1.0
+
+Name: AndroidManifest.xml
+SHA-256-Digest: RKzOerZgzpzVoceClUUKt9J1Z87YYQLWy7nXN+LU0mg=
+
+Name: DebugProbesKt.bin
+SHA-256-Digest: zT2jYSJBP4S+SEx3zeSndyn56PgaKFQI0HMwDIOFyjo=
+
+Name: META-INF/androidx.activity_activity-compose.version
+SHA-256-Digest: Of9T3OmLHPa1c437CWuCemV1pUB2eylDEMS+zGHph8M=
+
+Name: META-INF/androidx.activity_activity-ktx.version
+SHA-256-Digest: Of9T3OmLHPa1c437CWuCemV1pUB2eylDEMS+zGHph8M=
+
+Name: META-INF/androidx.activity_activity.version
+SHA-256-Digest: Of9T3OmLHPa1c437CWuCemV1pUB2eylDEMS+zGHph8M=
+
+Name: META-INF/androidx.annotation_annotation-experimental.version
+SHA-256-Digest: rLV6cTWy19bmZfZ/BW4hNTAjuTg19U3vGuUjv3bxv7M=
+
+Name: META-INF/androidx.arch.core_core-runtime.version
+SHA-256-Digest: G3xgY3AYhTTaxVYfuispiAk4KWl/zp5uiDLpKR0k7QA=
+
+Name: META-INF/androidx.autofill_autofill.version
+SHA-256-Digest: WYVJhIUxBN9cNT4vaBoV/HkkdC+aLkaMKa8kjc5FzgM=
+
+Name: META-INF/androidx.compose.animation_animation-core.version
+SHA-256-Digest: T1umo+OAv4EMyWi1jTCo1xY+r+ni+xrRm9xtnWSh5Uk=
+
+Name: META-INF/androidx.compose.animation_animation.version
+SHA-256-Digest: T1umo+OAv4EMyWi1jTCo1xY+r+ni+xrRm9xtnWSh5Uk=
+
+Name: META-INF/androidx.compose.foundation_foundation-layout.version
+SHA-256-Digest: T1umo+OAv4EMyWi1jTCo1xY+r+ni+xrRm9xtnWSh5Uk=
+
+Name: META-INF/androidx.compose.foundation_foundation.version
+SHA-256-Digest: T1umo+OAv4EMyWi1jTCo1xY+r+ni+xrRm9xtnWSh5Uk=
+
+Name: META-INF/androidx.compose.material3_material3.version
+SHA-256-Digest: eLWRQAxWt7Z7jLOyuKjmXpCTiX8Czgh45rVAXGhiD6c=
+
+Name: META-INF/androidx.compose.material_material-ripple.version
+SHA-256-Digest: T1umo+OAv4EMyWi1jTCo1xY+r+ni+xrRm9xtnWSh5Uk=
+
+Name: META-INF/androidx.compose.material_material.version
+SHA-256-Digest: T1umo+OAv4EMyWi1jTCo1xY+r+ni+xrRm9xtnWSh5Uk=
+
+Name: META-INF/androidx.compose.runtime_runtime-annotation.version
+SHA-256-Digest: T1umo+OAv4EMyWi1jTCo1xY+r+ni+xrRm9xtnWSh5Uk=
+
+Name: META-INF/androidx.compose.runtime_runtime-retain.version
+SHA-256-Digest: T1umo+OAv4EMyWi1jTCo1xY+r+ni+xrRm9xtnWSh5Uk=
+
+Name: META-INF/androidx.compose.runtime_runtime-saveable.version
+SHA-256-Digest: T1umo+OAv4EMyWi1jTCo1xY+r+ni+xrRm9xtnWSh5Uk=
+
+Name: META-INF/androidx.compose.runtime_runtime.version
+SHA-256-Digest: T1umo+OAv4EMyWi1jTCo1xY+r+ni+xrRm9xtnWSh5Uk=
+
+Name: META-INF/androidx.compose.ui_ui-geometry.version
+SHA-256-Digest: T1umo+OAv4EMyWi1jTCo1xY+r+ni+xrRm9xtnWSh5Uk=
+
+Name: META-INF/androidx.compose.ui_ui-graphics.version
+SHA-256-Digest: T1umo+OAv4EMyWi1jTCo1xY+r+ni+xrRm9xtnWSh5Uk=
+
+Name: META-INF/androidx.compose.ui_ui-text.version
+SHA-256-Digest: T1umo+OAv4EMyWi1jTCo1xY+r+ni+xrRm9xtnWSh5Uk=
+
+Name: META-INF/androidx.compose.ui_ui-tooling-data.version
+SHA-256-Digest: T1umo+OAv4EMyWi1jTCo1xY+r+ni+xrRm9xtnWSh5Uk=
+
+Name: META-INF/androidx.compose.ui_ui-tooling-preview.version
+SHA-256-Digest: T1umo+OAv4EMyWi1jTCo1xY+r+ni+xrRm9xtnWSh5Uk=
+
+Name: META-INF/androidx.compose.ui_ui-tooling.version
+SHA-256-Digest: T1umo+OAv4EMyWi1jTCo1xY+r+ni+xrRm9xtnWSh5Uk=
+
+Name: META-INF/androidx.compose.ui_ui-unit.version
+SHA-256-Digest: T1umo+OAv4EMyWi1jTCo1xY+r+ni+xrRm9xtnWSh5Uk=
+
+Name: META-INF/androidx.compose.ui_ui-util.version
+SHA-256-Digest: T1umo+OAv4EMyWi1jTCo1xY+r+ni+xrRm9xtnWSh5Uk=
+
+Name: META-INF/androidx.compose.ui_ui.version
+SHA-256-Digest: T1umo+OAv4EMyWi1jTCo1xY+r+ni+xrRm9xtnWSh5Uk=
+
+Name: META-INF/androidx.core_core-ktx.version
+SHA-256-Digest: Rggf2QVxonQWBAjryB/JG3j/ykBJ1HeZjjtpCawkXgU=
+
+Name: META-INF/androidx.core_core-viewtree.version
+SHA-256-Digest: WYVJhIUxBN9cNT4vaBoV/HkkdC+aLkaMKa8kjc5FzgM=
+
+Name: META-INF/androidx.core_core.version
+SHA-256-Digest: Rggf2QVxonQWBAjryB/JG3j/ykBJ1HeZjjtpCawkXgU=
+
+Name: META-INF/androidx.customview_customview-poolingcontainer.version
+SHA-256-Digest: WYVJhIUxBN9cNT4vaBoV/HkkdC+aLkaMKa8kjc5FzgM=
+
+Name: META-INF/androidx.datastore_datastore-core.version
+SHA-256-Digest: HltRzeUVOWqfp2KQnPjKZYTMxWSzJdLuvup2F1/pXE0=
+
+Name: META-INF/androidx.datastore_datastore-preferences-core.version
+SHA-256-Digest: HltRzeUVOWqfp2KQnPjKZYTMxWSzJdLuvup2F1/pXE0=
+
+Name: META-INF/androidx.datastore_datastore-preferences.version
+SHA-256-Digest: HltRzeUVOWqfp2KQnPjKZYTMxWSzJdLuvup2F1/pXE0=
+
+Name: META-INF/androidx.datastore_datastore.version
+SHA-256-Digest: HltRzeUVOWqfp2KQnPjKZYTMxWSzJdLuvup2F1/pXE0=
+
+Name: META-INF/androidx.documentfile_documentfile.version
+SHA-256-Digest: WYVJhIUxBN9cNT4vaBoV/HkkdC+aLkaMKa8kjc5FzgM=
+
+Name: META-INF/androidx.dynamicanimation_dynamicanimation.version
+SHA-256-Digest: WYVJhIUxBN9cNT4vaBoV/HkkdC+aLkaMKa8kjc5FzgM=
+
+Name: META-INF/androidx.emoji2_emoji2.version
+SHA-256-Digest: eLWRQAxWt7Z7jLOyuKjmXpCTiX8Czgh45rVAXGhiD6c=
+
+Name: META-INF/androidx.graphics_graphics-path.version
+SHA-256-Digest: ROFh5ElcrCz3hYBD6eZBjpV58N3ProJvmjcmIpaM4GY=
+
+Name: META-INF/androidx.interpolator_interpolator.version
+SHA-256-Digest: WYVJhIUxBN9cNT4vaBoV/HkkdC+aLkaMKa8kjc5FzgM=
+
+Name: META-INF/androidx.legacy_legacy-support-core-utils.version
+SHA-256-Digest: WYVJhIUxBN9cNT4vaBoV/HkkdC+aLkaMKa8kjc5FzgM=
+
+Name: META-INF/androidx.lifecycle_lifecycle-livedata-core-ktx.version
+SHA-256-Digest: 0turD9NscvN4hlruoLsdeyfj4WN6TzsN4KEI7LqLSOE=
+
+Name: META-INF/androidx.lifecycle_lifecycle-livedata-core.version
+SHA-256-Digest: 0turD9NscvN4hlruoLsdeyfj4WN6TzsN4KEI7LqLSOE=
+
+Name: META-INF/androidx.lifecycle_lifecycle-livedata.version
+SHA-256-Digest: 0turD9NscvN4hlruoLsdeyfj4WN6TzsN4KEI7LqLSOE=
+
+Name: META-INF/androidx.lifecycle_lifecycle-process.version
+SHA-256-Digest: 0turD9NscvN4hlruoLsdeyfj4WN6TzsN4KEI7LqLSOE=
+
+Name: META-INF/androidx.lifecycle_lifecycle-runtime-compose.version
+SHA-256-Digest: 0turD9NscvN4hlruoLsdeyfj4WN6TzsN4KEI7LqLSOE=
+
+Name: META-INF/androidx.lifecycle_lifecycle-runtime-ktx.version
+SHA-256-Digest: 0turD9NscvN4hlruoLsdeyfj4WN6TzsN4KEI7LqLSOE=
+
+Name: META-INF/androidx.lifecycle_lifecycle-runtime.version
+SHA-256-Digest: 0turD9NscvN4hlruoLsdeyfj4WN6TzsN4KEI7LqLSOE=
+
+Name: META-INF/androidx.lifecycle_lifecycle-service.version
+SHA-256-Digest: 0turD9NscvN4hlruoLsdeyfj4WN6TzsN4KEI7LqLSOE=
+
+Name: META-INF/androidx.lifecycle_lifecycle-viewmodel-compose.version
+SHA-256-Digest: 0turD9NscvN4hlruoLsdeyfj4WN6TzsN4KEI7LqLSOE=
+
+Name: META-INF/androidx.lifecycle_lifecycle-viewmodel-ktx.version
+SHA-256-Digest: 0turD9NscvN4hlruoLsdeyfj4WN6TzsN4KEI7LqLSOE=
+
+Name: META-INF/androidx.lifecycle_lifecycle-viewmodel-savedstate.versi
+ on
+SHA-256-Digest: 0turD9NscvN4hlruoLsdeyfj4WN6TzsN4KEI7LqLSOE=
+
+Name: META-INF/androidx.lifecycle_lifecycle-viewmodel.version
+SHA-256-Digest: 0turD9NscvN4hlruoLsdeyfj4WN6TzsN4KEI7LqLSOE=
+
+Name: META-INF/androidx.loader_loader.version
+SHA-256-Digest: WYVJhIUxBN9cNT4vaBoV/HkkdC+aLkaMKa8kjc5FzgM=
+
+Name: META-INF/androidx.localbroadcastmanager_localbroadcastmanager.ve
+ rsion
+SHA-256-Digest: WYVJhIUxBN9cNT4vaBoV/HkkdC+aLkaMKa8kjc5FzgM=
+
+Name: META-INF/androidx.navigation_navigation-common.version
+SHA-256-Digest: 3UzEOV774yTzdfAMZo8QM9VU9Tc/LZeIhGEwUApsoPc=
+
+Name: META-INF/androidx.navigation_navigation-compose.version
+SHA-256-Digest: 3UzEOV774yTzdfAMZo8QM9VU9Tc/LZeIhGEwUApsoPc=
+
+Name: META-INF/androidx.navigation_navigation-runtime.version
+SHA-256-Digest: 3UzEOV774yTzdfAMZo8QM9VU9Tc/LZeIhGEwUApsoPc=
+
+Name: META-INF/androidx.navigationevent_navigationevent-compose.versio
+ n
+SHA-256-Digest: ROFh5ElcrCz3hYBD6eZBjpV58N3ProJvmjcmIpaM4GY=
+
+Name: META-INF/androidx.navigationevent_navigationevent.version
+SHA-256-Digest: ROFh5ElcrCz3hYBD6eZBjpV58N3ProJvmjcmIpaM4GY=
+
+Name: META-INF/androidx.print_print.version
+SHA-256-Digest: WYVJhIUxBN9cNT4vaBoV/HkkdC+aLkaMKa8kjc5FzgM=
+
+Name: META-INF/androidx.profileinstaller_profileinstaller.version
+SHA-256-Digest: eLWRQAxWt7Z7jLOyuKjmXpCTiX8Czgh45rVAXGhiD6c=
+
+Name: META-INF/androidx.room_room-ktx.version
+SHA-256-Digest: Syfuw2lHXgQDRUR4wloXd1A6lpgnJZol9ZepA+kb2NQ=
+
+Name: META-INF/androidx.room_room-runtime.version
+SHA-256-Digest: Syfuw2lHXgQDRUR4wloXd1A6lpgnJZol9ZepA+kb2NQ=
+
+Name: META-INF/androidx.savedstate_savedstate-compose.version
+SHA-256-Digest: eLWRQAxWt7Z7jLOyuKjmXpCTiX8Czgh45rVAXGhiD6c=
+
+Name: META-INF/androidx.savedstate_savedstate-ktx.version
+SHA-256-Digest: eLWRQAxWt7Z7jLOyuKjmXpCTiX8Czgh45rVAXGhiD6c=
+
+Name: META-INF/androidx.savedstate_savedstate.version
+SHA-256-Digest: eLWRQAxWt7Z7jLOyuKjmXpCTiX8Czgh45rVAXGhiD6c=
+
+Name: META-INF/androidx.sqlite_sqlite-framework.version
+SHA-256-Digest: j94FUjaMZIebPyPHLfUwi87kWrfEImrS0Y79EtHy6WA=
+
+Name: META-INF/androidx.sqlite_sqlite-ktx.version
+SHA-256-Digest: j94FUjaMZIebPyPHLfUwi87kWrfEImrS0Y79EtHy6WA=
+
+Name: META-INF/androidx.sqlite_sqlite.version
+SHA-256-Digest: j94FUjaMZIebPyPHLfUwi87kWrfEImrS0Y79EtHy6WA=
+
+Name: META-INF/androidx.startup_startup-runtime.version
+SHA-256-Digest: HltRzeUVOWqfp2KQnPjKZYTMxWSzJdLuvup2F1/pXE0=
+
+Name: META-INF/androidx.tracing_tracing-ktx.version
+SHA-256-Digest: HltRzeUVOWqfp2KQnPjKZYTMxWSzJdLuvup2F1/pXE0=
+
+Name: META-INF/androidx.tracing_tracing.version
+SHA-256-Digest: HltRzeUVOWqfp2KQnPjKZYTMxWSzJdLuvup2F1/pXE0=
+
+Name: META-INF/androidx.transition_transition.version
+SHA-256-Digest: yx2aMLxKuKOX85t9eGu4KsoLgWB37vw118giAX119qU=
+
+Name: META-INF/androidx.versionedparcelable_versionedparcelable.versio
+ n
+SHA-256-Digest: zFL2eISLgUNzdXtGA4O/YZYOSUPCA3Na3eCjULPlCYk=
+
+Name: META-INF/androidx.window_window-core.version
+SHA-256-Digest: rLV6cTWy19bmZfZ/BW4hNTAjuTg19U3vGuUjv3bxv7M=
+
+Name: META-INF/androidx.window_window.version
+SHA-256-Digest: rLV6cTWy19bmZfZ/BW4hNTAjuTg19U3vGuUjv3bxv7M=
+
+Name: META-INF/androidx.work_work-runtime-ktx.version
+SHA-256-Digest: 9Sb15/IU5JFsUeFqYfsb5dUw1n5Exl2G2yW4QWRjsQw=
+
+Name: META-INF/androidx.work_work-runtime.version
+SHA-256-Digest: 9Sb15/IU5JFsUeFqYfsb5dUw1n5Exl2G2yW4QWRjsQw=
+
+Name: META-INF/androidx/annotation/annotation/LICENSE.txt
+SHA-256-Digest: gJ+h7SFFD1mCfR6a7HILvEtodDT6Iig8bLXdgqR6ucA=
+
+Name: META-INF/androidx/collection/collection-ktx/LICENSE.txt
+SHA-256-Digest: gJ+h7SFFD1mCfR6a7HILvEtodDT6Iig8bLXdgqR6ucA=
+
+Name: META-INF/androidx/collection/collection/LICENSE.txt
+SHA-256-Digest: gJ+h7SFFD1mCfR6a7HILvEtodDT6Iig8bLXdgqR6ucA=
+
+Name: META-INF/androidx/datastore/datastore-core-okio/LICENSE.txt
+SHA-256-Digest: gJ+h7SFFD1mCfR6a7HILvEtodDT6Iig8bLXdgqR6ucA=
+
+Name: META-INF/androidx/datastore/datastore-preferences-external-proto
+ buf/LICENSE.txt
+SHA-256-Digest: oBtxL7sw+AuGhRRotvpY6A6raPafMl6Iu8fd9HzxsGM=
+
+Name: META-INF/androidx/datastore/datastore-preferences-proto/LICENSE.
+ txt
+SHA-256-Digest: gJ+h7SFFD1mCfR6a7HILvEtodDT6Iig8bLXdgqR6ucA=
+
+Name: META-INF/androidx/lifecycle/lifecycle-common-java8/LICENSE.txt
+SHA-256-Digest: gJ+h7SFFD1mCfR6a7HILvEtodDT6Iig8bLXdgqR6ucA=
+
+Name: META-INF/androidx/lifecycle/lifecycle-common/LICENSE.txt
+SHA-256-Digest: gJ+h7SFFD1mCfR6a7HILvEtodDT6Iig8bLXdgqR6ucA=
+
+Name: META-INF/androidx/room/room-common/LICENSE.txt
+SHA-256-Digest: gJ+h7SFFD1mCfR6a7HILvEtodDT6Iig8bLXdgqR6ucA=
+
+Name: META-INF/com/android/build/gradle/app-metadata.properties
+SHA-256-Digest: pM3kaHlttbuIw8t7wCpakU4hPP4x95ukNso0u+Uv5uo=
+
+Name: META-INF/kotlinx_coroutines_android.version
+SHA-256-Digest: NNWX20PKU7L9csy90a96D+I4wsC4Mh2tj0OhYTFD/GI=
+
+Name: META-INF/kotlinx_coroutines_core.version
+SHA-256-Digest: NNWX20PKU7L9csy90a96D+I4wsC4Mh2tj0OhYTFD/GI=
+
+Name: META-INF/native-image/okhttp/okhttp/native-image.properties
+SHA-256-Digest: EotkddP73qmhoP5Es5JhP7GyamL9gWaIPTKxgJN0W2c=
+
+Name: META-INF/services/kotlinx.coroutines.CoroutineExceptionHandler
+SHA-256-Digest: MSm47fbbB95vj/R2leIXfIu6Tu0pYtMIXHGeWsu1ijM=
+
+Name: META-INF/services/kotlinx.coroutines.internal.MainDispatcherFact
+ ory
+SHA-256-Digest: oep36o+T9Bkla25m8pcT+VDY1ukEQrYI2ICkgAO163I=
+
+Name: assets/PublicSuffixDatabase.list
+SHA-256-Digest: x1q4J6/X//9ZpRsUcpwl2/w7RSN+tAzPAr7Ht9RDBKQ=
+
+Name: assets/chaquopy/app.imy
+SHA-256-Digest: 34e7r226piPE6AJaGlT6HG1G87aWGS4zexQJDUQFHBI=
+
+Name: assets/chaquopy/bootstrap-native/arm64-v8a/_bz2.cpython-313-aarc
+ h64-linux-android.so
+SHA-256-Digest: NSST/s1dxuYvc3y6aRc4ah0R+6dHK6ZFjUvz6tVyZgw=
+
+Name: assets/chaquopy/bootstrap-native/arm64-v8a/_ctypes.cpython-313-a
+ arch64-linux-android.so
+SHA-256-Digest: S84ztNxaBn/FCFmp/smJdJdSo6nS42hiGSW2E1TUCko=
+
+Name: assets/chaquopy/bootstrap-native/arm64-v8a/_datetime.cpython-313
+ -aarch64-linux-android.so
+SHA-256-Digest: DLNXevaicBvMf+seZ17Mve+Iu4DqfUbLO/5dd789Zz4=
+
+Name: assets/chaquopy/bootstrap-native/arm64-v8a/_lzma.cpython-313-aar
+ ch64-linux-android.so
+SHA-256-Digest: Y9kkgSTSlJpekEGbsi28b0CsYq0Ohrfr5J0LSIsjM04=
+
+Name: assets/chaquopy/bootstrap-native/arm64-v8a/_opcode.cpython-313-a
+ arch64-linux-android.so
+SHA-256-Digest: 8jof/m0R4p0UAPehXDx+TCKe7PG4gSxvSh8NWo7qR+4=
+
+Name: assets/chaquopy/bootstrap-native/arm64-v8a/_random.cpython-313-a
+ arch64-linux-android.so
+SHA-256-Digest: J0SnIDvGJ+kY2c26MyrfAIkWqXaL3PsltaRI1hNLSKg=
+
+Name: assets/chaquopy/bootstrap-native/arm64-v8a/_struct.cpython-313-a
+ arch64-linux-android.so
+SHA-256-Digest: +upFQBp2G13LEMk7RR+Rlr9/ujjCkt/rIU6qfaUb5RY=
+
+Name: assets/chaquopy/bootstrap-native/arm64-v8a/binascii.cpython-313-
+ aarch64-linux-android.so
+SHA-256-Digest: uSj+3ZwbblVZP/0y/xadbGhLOLnlH97XmxJZetaapQg=
+
+Name: assets/chaquopy/bootstrap-native/arm64-v8a/java/chaquopy.so
+SHA-256-Digest: JP3s5G9E1aADcZEjXTP3ANZc1nYXQrdH3XWUxbwJJK0=
+
+Name: assets/chaquopy/bootstrap-native/arm64-v8a/math.cpython-313-aarc
+ h64-linux-android.so
+SHA-256-Digest: zvMkLOVcmuaE93bN0iclP8NstFhVvrAaHxgusZy7EVQ=
+
+Name: assets/chaquopy/bootstrap-native/arm64-v8a/mmap.cpython-313-aarc
+ h64-linux-android.so
+SHA-256-Digest: STD+BQgi9FTY9V/gzyGFM9N7TXJgcs8w7dk5LiIY6c4=
+
+Name: assets/chaquopy/bootstrap-native/arm64-v8a/zlib.cpython-313-aarc
+ h64-linux-android.so
+SHA-256-Digest: dMbrF0Edc2im8CIxnLUZn3Lae1CKFN4/ZO77kSCMdNI=
+
+Name: assets/chaquopy/bootstrap.imy
+SHA-256-Digest: f5uvSS9vVf+vkt5JLiObfU6OXKegqzoHaYo19BNJUnY=
+
+Name: assets/chaquopy/build.json
+SHA-256-Digest: vpK93TbupBkgY9kTr+lGGFLJzHUmDbtpxMUjzUtBJcw=
+
+Name: assets/chaquopy/cacert.pem
+SHA-256-Digest: LvUq1WtIA+JkBFyRXlXCNsv6BFuEuB7+/CGKGetEvSs=
+
+Name: assets/chaquopy/requirements-arm64-v8a.imy
+SHA-256-Digest: hznHbmgfkAkjuQDJ3w73XPQh05yrtUZQxLmtGbanbYU=
+
+Name: assets/chaquopy/requirements-common.imy
+SHA-256-Digest: XErB+MHSqibmZKzFtZ7tgww4AG/w7KUQ0evvAa8LoPw=
+
+Name: assets/chaquopy/stdlib-arm64-v8a.imy
+SHA-256-Digest: 2zrEYqkAAU8m4c4aGQFRz7afg8h8RZ7l7qx+sqVAdpU=
+
+Name: assets/chaquopy/stdlib-common.imy
+SHA-256-Digest: FwlCaHqBA1BYkgKmW07jtLTGNExd3XUM3vNatstycGY=
+
+Name: assets/mlc-app-config.json
+SHA-256-Digest: fEc0E5XBsn4XSLXCepCq0f3HyIVzLRr1TgOkYKyWtTg=
+
+Name: assets/models/README.md
+SHA-256-Digest: G4BWUxW5snvA4snBrDA+nBiXc15f3NLJqNttxKH8lmA=
+
+Name: assets/original-dashboard/SOURCE-SHA256SUMS
+SHA-256-Digest: 9ISd4iQiK/z66VjB4uYpP0Z2I2uihm4TmvJexGzUgrM=
+
+Name: assets/original-dashboard/pro.css
+SHA-256-Digest: 51FDzpIBp7G7cE0r3WYmOVbkZ0OwG3ktVScV5QGvwSs=
+
+Name: assets/original-dashboard/pro.html
+SHA-256-Digest: R8JKNrttx+2gCdKmJu7usmgG+vhPYrhVqlU//Da/bxs=
+
+Name: assets/original-dashboard/pro_boot.js
+SHA-256-Digest: xC++apIcq0nVsY2qZyyC1GeDKNImJscEgmTqqFqjBb8=
+
+Name: assets/original-dashboard/pro_charts.js
+SHA-256-Digest: jVwM7kcwyeCK4mNJy60ucvR+OwdYqCHqsf4bktNZTa0=
+
+Name: assets/original-dashboard/pro_core.js
+SHA-256-Digest: Js+uK+GyT8bUCaWie3GFXHYbb52CjCfayfsAo/okQu0=
+
+Name: assets/original-dashboard/pro_i18n.js
+SHA-256-Digest: nRjfzzI9ciAJ/0JxHRqIJEzDrMps/zsW8uglbGoey8k=
+
+Name: assets/original-dashboard/pro_markets.js
+SHA-256-Digest: L3gSVkoYap4RvoJB+1pSPYRLPGJnvgzUbGOVmQ8Yiyo=
+
+Name: assets/original-dashboard/pro_more.js
+SHA-256-Digest: DxjKaHVQlXmHMPPNRAG0TDr9IKZWuUci4Waz1CVjDac=
+
+Name: assets/original-dashboard/pro_overview.js
+SHA-256-Digest: Qk4B+pChTJo+XBgSZVUx9HXPZd9HHZIW6TNLz+8Ywqo=
+
+Name: assets/original-dashboard/pro_signals.js
+SHA-256-Digest: Pkrv963UOD9wrbDAxKWjGgqfVNYd6YXqoPw+DSq+Y4c=
+
+Name: assets/original-dashboard/pro_tools.js
+SHA-256-Digest: V/vNXoP2IscalEEYNPw7Hd1e4i5ZGdgY3xd1xGaP3jk=
+
+Name: assets/original-dashboard/pro_trades.js
+SHA-256-Digest: nuYCtSQEw8z7ZndXyGL/i3WJl+Ibv8BqPxXQ1PsHq6I=
+
+Name: classes.dex
+SHA-256-Digest: IP/b0MeFZbnbRWybnslkF3u0I08DuKgX/h2lMLF1K2M=
+
+Name: classes10.dex
+SHA-256-Digest: V8Ym1nZArNVOF36vWM3S//K/lEYUbwmiVRxrOnMR798=
+
+Name: classes11.dex
+SHA-256-Digest: /uJU7DVDfaEl/Ma6JeAZuUWzo9vqd7dOpohUIwyh2ro=
+
+Name: classes12.dex
+SHA-256-Digest: bkJ70t6fZ9MpYQWzX0VU5AuDMmTgt+70gnT/73Rmgv0=
+
+Name: classes13.dex
+SHA-256-Digest: zcXjOVYSj+KaNuNyblPVwtP4BPO47+PL+HEFtgAxmr8=
+
+Name: classes2.dex
+SHA-256-Digest: cXAsZTdSdul3x7b8oKYK+HxAvgCKm95XgnHw4NjS06c=
+
+Name: classes3.dex
+SHA-256-Digest: sSZrx0e0HSWnEZUTxgwVfHIfB/cwWRTWnPty6RUAgTY=
+
+Name: classes4.dex
+SHA-256-Digest: t7yyoVNpXcFiwFnvHj6jSx3EZcGVLhE6dtIfaDruDiw=
+
+Name: classes5.dex
+SHA-256-Digest: 6SH4oHk+aMxj8v0A36vDSEoBobAp2DhkquENsWnKxiM=
+
+Name: classes6.dex
+SHA-256-Digest: o9eYSmUWzYkZxHa8d+EIuW26iVm02Jj5gEjEdFccS9Q=
+
+Name: classes7.dex
+SHA-256-Digest: BfU3zYylWusb/CXrxnBFRz/Y1B+5exROSgy9JW/Dess=
+
+Name: classes8.dex
+SHA-256-Digest: 5TqjZEE1A3/g126H2U+3TKynpU4NFUfWzg3XrksVcLA=
+
+Name: classes9.dex
+SHA-256-Digest: O2DD/t7Q29KO4BO7TOfHysuMC8/fEtOtaXaHQBSsFRY=
+
+Name: kotlin/annotation/annotation.kotlin_builtins
+SHA-256-Digest: X3XUNS5DJmSyojXEcrmRz4g2XHP1/LXh+cwsvktBCr4=
+
+Name: kotlin/collections/collections.kotlin_builtins
+SHA-256-Digest: DmVOA6OOEZ3g9NEWM3Eb1X4eixqHbtp0qQEAoqbn2qQ=
+
+Name: kotlin/concurrent/atomics/atomics.kotlin_builtins
+SHA-256-Digest: lVA1UnOT0WWiLaTLnZkvQrSjC28HCRjz4rHyZ4+DzJ0=
+
+Name: kotlin/coroutines/coroutines.kotlin_builtins
+SHA-256-Digest: mKs6PBj8sjdSjdY/pImBXFg+HWwT3r0qJ6xtdMz4cXs=
+
+Name: kotlin/internal/internal.kotlin_builtins
+SHA-256-Digest: ZHEvlIQOaz+BI/Ui8y0IxG8IPYfDEqdJAffAAiTed14=
+
+Name: kotlin/kotlin.kotlin_builtins
+SHA-256-Digest: xCQCFbwg5xsBzGK0Pt69AnSbMknX2qjn8dwVFPBkwnQ=
+
+Name: kotlin/ranges/ranges.kotlin_builtins
+SHA-256-Digest: +dNbg2zLU4CAOqtebHbXCLFTb8bILycYXoz/WROCThw=
+
+Name: kotlin/reflect/reflect.kotlin_builtins
+SHA-256-Digest: I+y8fLs1TzG6N6G+F5PTu1PADJLNzzhndZ0J2Tih18M=
+
+Name: lib/arm64-v8a/libaiquantx_runtime.so
+SHA-256-Digest: Aqq+DAZSPHu0DNt9SkouwdqMq4ogEyGvA/Za2xOb7Do=
+
+Name: lib/arm64-v8a/libandroidx.graphics.path.so
+SHA-256-Digest: Qemnk8Q6D0/dsZ4z80a6zkZPMPiIunuer5YpTqEVv7Y=
+
+Name: lib/arm64-v8a/libchaquopy_java.so
+SHA-256-Digest: qDvED9nyPZIrgx4xeU3nJmNyp2nvYWUsnBAQTX/X2rE=
+
+Name: lib/arm64-v8a/libcrypto_chaquopy.so
+SHA-256-Digest: dmwXRLMtpiTKeNOZaAa0NjHygiJXa6gLtWiOXDBB8L4=
+
+Name: lib/arm64-v8a/libcrypto_python.so
+SHA-256-Digest: 4Tc0N3N3YDzanC6m1hcfxNY52KB2gFCooizao7QPDs4=
+
+Name: lib/arm64-v8a/libdatastore_shared_counter.so
+SHA-256-Digest: lsE5aZXMjuMshbiMtBSmenMn9/X6oRldJBvC/hV5Jm0=
+
+Name: lib/arm64-v8a/libpython3.13.so
+SHA-256-Digest: cFMbf2+YcinkmplxwdtlQLg36Ky2o55ktPOw3Drx4RI=
+
+Name: lib/arm64-v8a/libpython3.so
+SHA-256-Digest: 2hOeXuVdzLhh4ieJZIOmkfWyhexlB04mOTVTvQd4IYg=
+
+Name: lib/arm64-v8a/libsqlite3_chaquopy.so
+SHA-256-Digest: HjSNzu+cRnVOa+FPKljm00RBr7A5dLNvoHEPjuUOvy0=
+
+Name: lib/arm64-v8a/libsqlite3_python.so
+SHA-256-Digest: 6MnCYBIkShdQE9FxiKZTAKvtuUa9lZtbWfwZtj37krk=
+
+Name: lib/arm64-v8a/libssl_chaquopy.so
+SHA-256-Digest: Ak16dpbniUQ2QmRd81kpmUqopKPLTUay/nQV1k+aIoI=
+
+Name: lib/arm64-v8a/libssl_python.so
+SHA-256-Digest: xU474NIcQ9kIsIkdjId1eF9ARcFo0hEFtyhPiJU4OUQ=
+
+Name: lib/arm64-v8a/libtvm4j_runtime_packed.so
+SHA-256-Digest: Pk6TQZMmbUKz0gV5H4ISi4xDLoKg+o6YkGwfY8iFNSU=
+
+Name: res/color/vector_tint_color.xml
+SHA-256-Digest: S7tO8+Dj2yYKBdeUBHoXZeQg1pnuVnPpC1f/aCov404=
+
+Name: res/color/vector_tint_theme_color.xml
+SHA-256-Digest: zzTcW9tKbRVoFD4RWsTjREg4Osdyhi7w/bt/6JNsbdM=
+
+Name: res/drawable-hdpi-v4/notification_bg_low_normal.9.png
+SHA-256-Digest: IfC1UoC+ELGHzv+O3vSlpwR2g+bp/PR95BCqODn0EJQ=
+
+Name: res/drawable-hdpi-v4/notification_bg_low_pressed.9.png
+SHA-256-Digest: Qq7gsDiD6U315UM0ijl9EwLBuCIYlYcag7gYmfWpZHs=
+
+Name: res/drawable-hdpi-v4/notification_bg_normal.9.png
+SHA-256-Digest: DGMox7JCBXCn7DizvrO6yaKdiVrBq3I5MVq6cmZBhZM=
+
+Name: res/drawable-hdpi-v4/notification_bg_normal_pressed.9.png
+SHA-256-Digest: GLMo2AF+Z31arT29ZrrjVrXKyXjG8GcJOOpkjlHQ62Y=
+
+Name: res/drawable-hdpi-v4/notification_oversize_large_icon_bg.png
+SHA-256-Digest: qgAIjQ2f2XvZLtn/0ptUu2mkiphKpzRIzlU/udgSvkE=
+
+Name: res/drawable-hdpi-v4/notify_panel_notification_icon_bg.png
+SHA-256-Digest: hDDsAD4APz8roveNSP0VDiVAdmflMOguh6fUhBwP1nY=
+
+Name: res/drawable-mdpi-v4/notification_bg_low_normal.9.png
+SHA-256-Digest: L3+9oLpuU+mkfi/A4k4yxEfGE6WAjC1ihdxlHoOgetc=
+
+Name: res/drawable-mdpi-v4/notification_bg_low_pressed.9.png
+SHA-256-Digest: 4Xdh7SgO3ZPXFBvVBLcPnp4VqGUiiNnmMzv0zpZO+EQ=
+
+Name: res/drawable-mdpi-v4/notification_bg_normal.9.png
+SHA-256-Digest: qGdqF5OsgxD/sSmGIy32bfCS0pwkKu7cK3NVbAENONw=
+
+Name: res/drawable-mdpi-v4/notification_bg_normal_pressed.9.png
+SHA-256-Digest: mcFNaFW4viltWAF9N1G43IScR7bR2Aq2FP+QdQgORhs=
+
+Name: res/drawable-mdpi-v4/notify_panel_notification_icon_bg.png
+SHA-256-Digest: DXc+YsdWQiMTJihGx4flj2fg7ofkXhrplCAC6BbEy54=
+
+Name: res/drawable-nodpi-v4/aiquantx_android_mascot.webp
+SHA-256-Digest: wNExe6ZJx8Ft/gEjrGQxdxlkUWmo3GieIbcXfYRvqeg=
+
+Name: res/drawable-v21/notification_action_background.xml
+SHA-256-Digest: 3WHuFKTgO9kQT6QKctB0L8kmqw2EO8b/eIbi8LxN6mk=
+
+Name: res/drawable-xhdpi-v4/notification_bg_low_normal.9.png
+SHA-256-Digest: PgmvohxFNywDVZjAF8j7QFptZ45suE3IV1gcs7QOSC0=
+
+Name: res/drawable-xhdpi-v4/notification_bg_low_pressed.9.png
+SHA-256-Digest: IDQyIvn3ndVlw6IkhJTUUucIIKwcQ3Fzw4ut1F+WKv0=
+
+Name: res/drawable-xhdpi-v4/notification_bg_normal.9.png
+SHA-256-Digest: VZv3g9dlwCM46XlSvcnGaJx/+ZCQuMmBM2kRjaiwgPA=
+
+Name: res/drawable-xhdpi-v4/notification_bg_normal_pressed.9.png
+SHA-256-Digest: 0nr0NRAcpMvsDIQL0waHkYzTnrg6qxSHQghVYjpFmYs=
+
+Name: res/drawable-xhdpi-v4/notify_panel_notification_icon_bg.png
+SHA-256-Digest: tE7to016Upwv5VcZ6wmPopcHyqkdGN4Gp6d11ua8+XM=
+
+Name: res/drawable/ic_call_answer.xml
+SHA-256-Digest: X2N23+GZ2KbkADPT5iOYnQUsmy+XTQDIJPu4t2/G/eg=
+
+Name: res/drawable/ic_call_answer_low.xml
+SHA-256-Digest: j5rKyrry37S7U9q3znvsnBRRzgoCGf+qQXYOqC2j0tY=
+
+Name: res/drawable/ic_call_answer_video.xml
+SHA-256-Digest: XUzarlg4rZRCwIX5UbdmsoCL/xO4yFoU4Lz4VxUUSSw=
+
+Name: res/drawable/ic_call_answer_video_low.xml
+SHA-256-Digest: SpWVgAgOux2CKiRZpCNNKr8N0LZdnCi9qMJY2vyIjFE=
+
+Name: res/drawable/ic_call_decline.xml
+SHA-256-Digest: LYJbeczmAgNJL/CaBIJtsKyNnrm8D7n7E5rhqlzeD2c=
+
+Name: res/drawable/ic_call_decline_low.xml
+SHA-256-Digest: yDITZIAkCbr0124qhOMDhxWFvclbA5UEDF7OoOIFEQU=
+
+Name: res/drawable/notification_bg.xml
+SHA-256-Digest: C3W07bqO5Rk6vHZePSJLPrl8oGibCoZnpIGDW1VA2/8=
+
+Name: res/drawable/notification_bg_low.xml
+SHA-256-Digest: Uo1yqQ69vj+U59H9fk6nJoeTAfSgRTdD54jsjR1155c=
+
+Name: res/drawable/notification_icon_background.xml
+SHA-256-Digest: s4AaovZg3i0QvPiv3aWX5bZWfwheJUJftpsh0tsjBPY=
+
+Name: res/drawable/notification_tile_bg.xml
+SHA-256-Digest: U1YfkX3ew8WJcly31TIQ4ttA1HBs6A40KG5TH/lG9Vg=
+
+Name: res/layout-v21/notification_action.xml
+SHA-256-Digest: U6H3+ynHXzCXQjdXSsyNNbYz7txJB+FpCd4fxPMeYVk=
+
+Name: res/layout-v21/notification_action_tombstone.xml
+SHA-256-Digest: QwA+lpL/roVxwHQUzJJVPgYRgCg1APcbYFWBzhhqLFs=
+
+Name: res/layout-v21/notification_template_custom_big.xml
+SHA-256-Digest: 8NG+MaOKZ5DKuusJpMaJ2OAfV4HUc1xARg+fl1oBZX8=
+
+Name: res/layout-v21/notification_template_icon_group.xml
+SHA-256-Digest: THuLxch21J3GTfOpfPuM6vChyD36hwZo8nGXEiMvXiw=
+
+Name: res/layout/custom_dialog.xml
+SHA-256-Digest: /PYZdtv7ajJzT8ZBSUoZlZQF3VHWBrA1gekT6AwkIY8=
+
+Name: res/layout/ime_base_split_test_activity.xml
+SHA-256-Digest: N/8EBZH5Z4a/r509k3/t8vL5fiGMBr6z5/6KJEKhgag=
+
+Name: res/layout/ime_secondary_split_test_activity.xml
+SHA-256-Digest: tmMo7IqCHocXAzgS5ideV9l+B4ljlJ1FuxMY2HhIcFI=
+
+Name: res/layout/notification_template_part_chronometer.xml
+SHA-256-Digest: Sk/zzFKi+GWnFfXrS0LSRKMrl6b8Pmx1CAaLkbUr61M=
+
+Name: res/layout/notification_template_part_time.xml
+SHA-256-Digest: QG5A3EEGWRf8VFx71Nk+LQM73XKlnwY49uRdmXk/PUw=
+
+Name: resources.arsc
+SHA-256-Digest: 4JYb2EKBy5b6ZsfBdmIrnWq2dj7wf95pUOSU1GeCQNw=
+
