@@ -16,7 +16,8 @@ Both model cards are updated in the compact overview and the dedicated Models pa
 The primary indicator now maps the reported native `ModelState` separately:
 - `NOT_INSTALLED`: Not loaded
 - `VERIFYING`, `LOADING`: Loading / preparing
-- `READY`, `RUNNING`, `LOADED`, `ACTIVE`: Active / ready
+- `READY`, `RUNNING`: Active / ready
+- Unknown state with `loaded=true` (including generic `LOADED`): Loaded, state unconfirmed
 - `GENERATING`: Generating (animated live dot)
 - `STOPPING`: Stopping (animated live dot)
 - `ERROR` or unavailable: Unavailable
