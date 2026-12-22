@@ -62,7 +62,7 @@
   function modelState(raw, loaded, reviewer, ar) {
     var value = String(raw || "UNKNOWN"), key = value.toUpperCase();
     if (reviewer) {
-      if (key === "IDLE") return { text: ar ? "في وضع الانتظار" : "Standby", cls: "mu", pulse: false, raw: value };
+      if (key === "IDLE") return { text: ar ? "لا توجد مراجعة جارية" : "No review running", cls: "mu", pulse: false, raw: value };
       if (key === "WAITING" || key === "QUEUED") return { text: ar ? "بانتظار المراجعة" : "Waiting for review", cls: "off", pulse: true, raw: value };
       if (key === "LOADING" || key === "INITIALIZING") return { text: ar ? "جارٍ تحميل المراجع" : "Loading reviewer", cls: "off", pulse: true, raw: value };
       if (key === "REVIEWING" || key === "GENERATING") return { text: ar ? "يراجع الآن" : "Reviewing now", cls: "on", pulse: true, raw: value };
@@ -72,7 +72,7 @@
       if (key === "ERROR" || key === "FAILED") return { text: ar ? "خطأ في المراجع" : "Reviewer error", cls: "bad", pulse: false, raw: value };
       return { text: value === "UNKNOWN" ? (ar ? "الحالة غير معروفة" : "Status unknown") : value, cls: "mu", pulse: false, raw: value };
     }
-    if (/GENERATING|INFERENCE/.test(key)) return { text: ar ? "يولّد الآن" : "Generating", cls: "on", pulse: true, raw: value };
+    if (/^(GENERATING|INFERENCE)$/.test(key)) return { text: ar ? "يولّد الآن" : "Generating", cls: "on", pulse: true, raw: value };
     if (/^(READY|LOADED|RUNNING|ACTIVE)$/.test(key)) return { text: ar ? "نشط وجاهز" : "Active / ready", cls: "on", pulse: false, raw: value };
     if (/STOPPING|CANCELLING|CANCELING/.test(key)) return { text: ar ? "جارٍ الإيقاف" : "Stopping", cls: "off", pulse: true, raw: value };
     if (/LOADING|INITIALIZ|PREPAR|VERIFYING|DOWNLOADING|IMPORTING/.test(key)) return { text: ar ? "جارٍ التحميل والتهيئة" : "Loading / preparing", cls: "off", pulse: true, raw: value };
