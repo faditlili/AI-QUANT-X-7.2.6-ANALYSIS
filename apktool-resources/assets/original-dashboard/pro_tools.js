@@ -40,7 +40,7 @@
           return '<span class="chip ' + (s.strategies[n] ? "up" : "down") + '">' + Q.esc(n) + " &middot; " + (s.strategies[n] ? Q.t("healthy") : Q.t("paused_s")) + "</span>";
         }).join("") + '</div><div class="kv">' + kv(Q.t("symbols"), s.symbols) + kv(Q.t("scan_every"), s.scan_every + Q.t("sec")) +
         kv(Q.t("protection"), s.protection.blocked ? Q.esc(s.protection.reason) : Q.t("ok"), s.protection.blocked ? "down" : "up") +
-        kv(Q.t("auto_active"), s.auto && s.auto.strategy ? Q.esc(s.auto.strategy) + " " + Q.esc(s.auto.rsi) + "/" + Q.esc(s.auto.ema) : "-") + "</div>");
+        kv(Q.t("auto_active"), s.auto && s.auto.strategy ? Q.esc(s.auto.strategy) + " " + Q.esc(s.auto.rsi) + "/" + Q.esc(s.auto.ema) : Q.t("auto_inactive")) + "</div>");
 
       var mlTxt = !ml.present ? Q.t("ml_none") : ml.valid ? Q.t("ml_on") : Q.t("ml_off");
       Q.paint("tl-h2", Q.head("signals", Q.t("ml"), "signals"));
