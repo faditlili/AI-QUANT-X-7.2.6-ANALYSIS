@@ -46,7 +46,11 @@
     return Math.floor(sec / 86400) + "d " + Math.floor((sec % 86400) / 3600) + Q.t("hours");
   };
   Q.now = function () { return Q.S.ov && Q.S.ov.now ? Q.S.ov.now : Math.floor(Date.now() / 1000); };
-  Q.ago = function (ts) { return ts ? Q.dur(Q.now() - ts) : "-"; };
+  Q.ago = function (ts) {
+    if (!ts) return "-";
+    var duration = Q.dur(Q.now() - ts);
+    return Q.S.lang === "ar" ? Q.t("ago") + " " + duration : duration + " " + Q.t("ago");
+  };
   Q.paint = function (id, html) {
     var el = Q.$(id);
     if (!el) return;
@@ -352,7 +356,7 @@
       if (st.last_error) out.push({ k: "warn", t: Q.t("al_error"), x: String(st.last_error) });
       if (!st.ws_connected && Q.S.online) out.push({ k: "info", t: Q.t("al_ws"), x: Q.t("al_ws_x") });
       var every = sys && sys.scan_every;
-      if (every && st.last_scan && ov.now - st.last_scan > every * 3 + 60) out.push({ k: "warn", t: Q.t("al_scan"), x: Q.dur(ov.now - st.last_scan) + " " + Q.t("ago") });
+      if (every && st.last_scan && ov.now - st.last_scan > every * 3 + 60) out.push({ k: "warn", t: Q.t("al_scan"), x: Q.ago(st.last_scan) });
     }
     if (rk && rk.daily_limit_hit) out.push({ k: "bad", t: Q.t("al_daily"), x: Q.t("limit_hit") });
     if (sys && sys.protection && sys.protection.blocked) out.push({ k: "bad", t: Q.t("protection"), x: sys.protection.reason });
