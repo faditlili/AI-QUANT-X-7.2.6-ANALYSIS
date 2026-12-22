@@ -27,7 +27,7 @@ The previous shortcut that converted every loaded=true state into Ready has been
 ### Qwen 2 — Qwen3-0.6B MLC reviewer
 
 The reviewer indicator distinguishes:
-- `IDLE`: Standby
+- `IDLE`: No review running (does not claim that the reviewer engine is loaded or ready)
 - `WAITING` / `QUEUED`: Waiting for review (animated live dot)
 - `LOADING`: Loading reviewer (animated live dot)
 - `REVIEWING`: Reviewing now (animated live dot)
