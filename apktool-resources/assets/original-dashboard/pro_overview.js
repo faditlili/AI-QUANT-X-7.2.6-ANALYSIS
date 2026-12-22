@@ -7,7 +7,13 @@
   Q.dailyPnl = function (n) {
     var h = Q.S.hist || [], today = Math.floor(Q.now() / 86400), map = {}, out = [], i;
     h.forEach(function (t) {
-      var closed = Number(t && t.closed), pnl = Number(t && t.pnl);
+      if (!t || t.closed == null || t.pnl == null) return;
+      var closedRaw = t.closed, pnlRaw = t.pnl;
+      if ((typeof closedRaw !== "number" && typeof closedRaw !== "string") ||
+          (typeof pnlRaw !== "number" && typeof pnlRaw !== "string") ||
+          (typeof closedRaw === "string" && !closedRaw.trim()) ||
+          (typeof pnlRaw === "string" && !pnlRaw.trim())) return;
+      var closed = Number(closedRaw), pnl = Number(pnlRaw);
       if (!isFinite(closed) || closed <= 0 || !isFinite(pnl)) return;
       var k = Math.floor(closed / 86400);
       map[k] = (map[k] || 0) + pnl;
