@@ -407,7 +407,7 @@
     catch (e) { if (window.console) console.error(e); }
   }
   Q.refresh = async function () {
-    if (Q._busy) return;
+    if (Q._busy) { Q._refreshPending = true; return; }
     Q._busy = true;
     try {
       try { Q.S.ov = await Q.api("/api/pro/overview"); Q.S.online = true; Q.S.err = ""; Q.S.t = Date.now(); Q.watch(); }
@@ -422,7 +422,13 @@
         })()
       ]);
       paintAll();
-    } finally { Q._busy = false; Q.tick(); }
+    } finally {
+      var refreshAgain = Q._refreshPending === true;
+      Q._refreshPending = false;
+      Q._busy = false;
+      Q.tick();
+      if (refreshAgain) Q.refresh();
+    }
   };
   Q.go = async function (tab) {
     if (!Q.views[tab]) tab = "overview";
@@ -437,7 +443,6 @@
     root.className = "vin";
     Q.views[tab].mount(root);
     try { window.scrollTo(0, 0); } catch (e) {}
-    Q._busy = false;
     await Q.refresh();
   };
   Q.start = function () {
