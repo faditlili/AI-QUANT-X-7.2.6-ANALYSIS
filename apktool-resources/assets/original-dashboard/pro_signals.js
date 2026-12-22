@@ -73,7 +73,7 @@
       return { text: value === "UNKNOWN" ? (ar ? "الحالة غير معروفة" : "Status unknown") : value, cls: "mu", pulse: false, raw: value };
     }
     if (/^(GENERATING|INFERENCE)$/.test(key)) return { text: ar ? "يولّد الآن" : "Generating", cls: "on", pulse: true, raw: value };
-    if (/^(READY|LOADED|RUNNING|ACTIVE)$/.test(key)) return { text: ar ? "نشط وجاهز" : "Active / ready", cls: "on", pulse: false, raw: value };
+    if (/^(READY|RUNNING)$/.test(key)) return { text: ar ? "نشط وجاهز" : "Active / ready", cls: "on", pulse: false, raw: value };
     if (/STOPPING|CANCELLING|CANCELING/.test(key)) return { text: ar ? "جارٍ الإيقاف" : "Stopping", cls: "off", pulse: true, raw: value };
     if (/LOADING|INITIALIZ|PREPAR|VERIFYING|DOWNLOADING|IMPORTING/.test(key)) return { text: ar ? "جارٍ التحميل والتهيئة" : "Loading / preparing", cls: "off", pulse: true, raw: value };
     if (/NOT[_ -]?LOADED|UNLOADED|NOT[_ -]?READY|MISSING|NOT_INSTALLED/.test(key)) return { text: ar ? "غير محمّل" : "Not loaded", cls: "off", pulse: false, raw: value };
