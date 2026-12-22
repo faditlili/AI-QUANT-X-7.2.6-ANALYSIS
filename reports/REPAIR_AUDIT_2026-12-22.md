@@ -42,6 +42,16 @@ File: `apktool-resources/assets/original-dashboard/pro_signals.js`
 - However, JADX failed to reconstruct the controller's `generateInternal` method: the method dump was skipped after a type-inference overflow involving 2,426 instruction units, and the reconstructed method throws UnsupportedOperationException. This is a decompiler limitation, not proof that the APK's DEX method throws at runtime.
 - Therefore, do not patch or replace this critical method using the reconstructed Java text. Any change to it must be made from verified smali/DEX-level material or from the original Android Gradle source.
 
+### Streaming, cancellation, and dual-engine UI
+
+- `NativeRuntime` declares a token-callback `nativeGenerateStream` method and native cancellation methods.
+- `QwenNativeRuntime.generateStream` dispatches native generation on the IO dispatcher and forwards callback tokens.
+- The Compose assistant send path creates a token channel, starts a stream collector, and calls `DualModelOrchestrator.generatePrimary` with a token callback.
+- The assistant UI includes an explicit stop action that calls `DualModelOrchestrator.cancelPrimary()`.
+- `DualModelOrchestrator` exposes primary cancellation and reviewer cancellation; its source schedules an MLC review after the primary response and marks cancelled reviews as deferred to prioritize interactive chat.
+- These are structural/source observations only. They do not prove that native token callbacks arrive correctly, cancellation interrupts a running native generation, or the reviewer runs successfully on the device.
+- JADX also failed to reconstruct the Compose stream collector's `invokeSuspend` method and replaced it with an UnsupportedOperationException stub in the reconstructed Java file. Do not treat that stub as APK runtime behavior or patch it as if it were original source.
+
 ### Rebuild feasibility
 
 - The extraction log records raw `classes.dex` through `classes13.dex` being copied.
