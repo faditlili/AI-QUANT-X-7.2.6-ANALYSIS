@@ -41,6 +41,9 @@
     g.setTransform(dpr, 0, 0, dpr, 0, 0);
     g.clearRect(0, 0, w, h);
     g.font = "10px ui-monospace,Menlo,Consolas,monospace";
+    // Keep chart numbers and coordinates LTR even when the surrounding WebView is RTL.
+    g.direction = "ltr";
+    g.textAlign = "left";
     return { g: g, w: w, h: h };
   }
   function rr(g, x, y, w, h, r) {                       // rounded rectangle without relying on ctx.roundRect
@@ -190,7 +193,11 @@
         var labelWidth = g.measureText(lb).width;
         var labelStep = Math.max(1, Math.ceil((labelWidth + 6) / Math.max(1, slot * 0.9)));
         if (i % labelStep === 0) {
-          g.fillText(lb, cx - labelWidth / 2, h - 5);
+          g.save();
+          g.direction = "rtl";
+          g.textAlign = "center";
+          g.fillText(lb, cx, h - 5);
+          g.restore();
         }
       }
     }
@@ -270,7 +277,7 @@
       if (pct < 0.5) return;                                // an empty arc draws nothing (a zero dash with round caps paints a dot)
       out += '<path class="fg" pathLength="100" stroke="' + it.color + '" stroke-width="13" stroke-dasharray="' + pct.toFixed(2) + ' 1000" d="' + d + '"/>' +   // gap > path: the pattern never repeats
         '<circle cx="' + dx.toFixed(1) + '" cy="' + dy.toFixed(1) + '" r="4.5" fill="#000" stroke="' + it.color + '" stroke-width="2.5"/>' +
-        '<text x="' + lx.toFixed(1) + '" y="' + ly.toFixed(1) + '" text-anchor="middle">' + Math.round(pct) + "%</text>";
+        '<text x="' + lx.toFixed(1) + '" y="' + ly.toFixed(1) + '" text-anchor="middle" direction="ltr" unicode-bidi="plaintext">' + Math.round(pct) + "%</text>";
     });
     return '<svg viewBox="0 0 200 112" class="gauge" role="img" aria-label="' + Q.esc(label || "") + '">' + out + "</svg>";
   };
