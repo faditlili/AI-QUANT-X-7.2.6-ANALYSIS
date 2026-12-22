@@ -184,7 +184,15 @@
       g.beginPath(); g.arc(cx, it.v >= 0 ? y + 5 : y + bh - 5, 2.4, 0, 6.2832); g.fill();
       g.fillStyle = i === sel ? "#fff" : COL.tx;
       var lb = String(it.label == null ? "" : it.label);
-      g.fillText(lb, cx - g.measureText(lb).width / 2, h - 5);
+      // On narrow screens, suppress labels that would collide with their neighbours.
+      // Keep the first and last labels for orientation and thin the rest by measured width.
+      if (lb) {
+        var labelWidth = g.measureText(lb).width;
+        var labelStep = Math.max(1, Math.ceil((labelWidth + 6) / Math.max(1, slot * 0.9)));
+        if (i === 0 || i === n - 1 || i % labelStep === 0) {
+          g.fillText(lb, cx - labelWidth / 2, h - 5);
+        }
+      }
     }
     var si = items[sel], sx = padL + sel * slot + slot / 2, sy = si.v >= 0 ? Y(si.v * pp) : Y(0) - 4;
     if (pp > 0.6) tip(g, w, o.fmt ? o.fmt(si.v) : Q.n(si.v, 2), sx, Math.max(2, Math.min(sy - 30, h - padB - 24)));
