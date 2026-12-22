@@ -8,6 +8,7 @@ const files = {
   manifest: read("apktool-resources/AndroidManifest.xml"),
   service: read("java-decompiled/sources/com/aiquantx/android/EngineForegroundService.java"),
   activity: read("java-decompiled/sources/com/aiquantx/android/MainActivity.java"),
+  tradingScreen: read("java-decompiled/sources/com/aiquantx/android/TradingEngineScreenKt$TradingEngineScreen$2$1$1$1$1.java"),
   provider: read("java-decompiled/sources/com/aiquantx/modelmanager/QwenRuntimeProvider.java"),
   controller: read("java-decompiled/sources/com/aiquantx/modelmanager/ModelSessionController.java"),
   orchestrator: read("java-decompiled/sources/com/aiquantx/modelmanager/DualModelOrchestrator.java"),
@@ -46,7 +47,7 @@ check("service exposes explicit stop and restart actions", () => {
   has(files.service, /requestRestart\(Context context\)/);
 });
 check("trading UI requests the foreground service", () => {
-  has(files.activity, /EngineForegroundService\.INSTANCE\.requestStart/);
+  has(files.tradingScreen, /EngineForegroundService\.INSTANCE\.requestStart/);
 });
 check("Qwen provider owns singleton primary and dual orchestrator", () => {
   has(files.provider, /private static volatile ModelSessionController instance/);
@@ -62,7 +63,7 @@ check("reviewer checks installed model and memory before inference", () => {
   has(files.orchestrator, /ReviewStatus\.DEFERRED/);
 });
 check("MLC serializes preload, release, and review with one gate", () => {
-  has(files.mlc, /private final Mutex gate/);
+  has(files.mlc, /private static final Mutex gate/);
   has(files.mlc, /BuildersKt\.withContext\(Dispatchers\.getIO\(\)/);
   has(files.mlc, /withLock/);
 });
