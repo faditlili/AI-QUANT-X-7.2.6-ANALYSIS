@@ -61,7 +61,10 @@
   }
   function modelState(raw, loaded, reviewer, ar) {
     var value = String(raw || "UNKNOWN"), key = value.toUpperCase();
-    if (!reviewer && loaded) return { text: ar ? "جاهز" : "Ready", cls: "up", raw: value };
+    if (!reviewer && key === "GENERATING") return { text: ar ? "يولّد الآن" : "Generating", cls: "up", raw: value };
+    if (!reviewer && key === "STOPPING") return { text: ar ? "جارٍ الإيقاف" : "Stopping", cls: "wa", raw: value };
+    if (!reviewer && key === "VERIFYING") return { text: ar ? "جارٍ التحقق" : "Verifying", cls: "wa", raw: value };
+    if (!reviewer && loaded && key === "UNKNOWN") return { text: ar ? "الحالة غير مؤكدة" : "State unconfirmed", cls: "mu", raw: value };
     if (reviewer) {
       if (key === "IDLE") return { text: ar ? "في وضع الانتظار" : "Standby", cls: "mu", raw: value };
       if (key === "WAITING") return { text: ar ? "بانتظار المراجعة" : "Waiting", cls: "wa", raw: value };
@@ -72,7 +75,8 @@
       if (key === "UNAVAILABLE") return { text: ar ? "غير متاح" : "Unavailable", cls: "down", raw: value };
       if (key === "ERROR") return { text: ar ? "خطأ في المراجع" : "Reviewer error", cls: "down", raw: value };
     }
-    if (/^(READY|LOADED|ACTIVE|RUNNING)$/.test(key)) return { text: ar ? "جاهز" : "Ready", cls: "up", raw: value };
+    if (/^(READY|LOADED)$/.test(key)) return { text: ar ? "جاهز" : "Ready", cls: "up", raw: value };
+    if (/^(ACTIVE|RUNNING)$/.test(key)) return { text: ar ? "نشط" : "Running", cls: "up", raw: value };
     if (/NOT[_ -]?LOADED|UNLOADED|NOT[_ -]?READY|MISSING|IDLE/.test(key)) return { text: ar ? "غير محمّل" : "Not loaded", cls: "off", raw: value };
     if (/DOWNLOADING|IMPORTING|PREPAR|INITIALIZ|LOADING/.test(key)) return { text: ar ? "قيد التهيئة" : "Preparing", cls: "wa", raw: value };
     if (/ERROR|FAIL|NOT_FOUND|UNAVAILABLE/.test(key)) return { text: ar ? "غير متاح" : "Unavailable", cls: "down", raw: value };
