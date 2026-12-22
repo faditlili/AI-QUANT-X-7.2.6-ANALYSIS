@@ -61,22 +61,25 @@
   }
   function modelState(raw, loaded, reviewer, ar) {
     var value = String(raw || "UNKNOWN"), key = value.toUpperCase();
-    if (!reviewer && loaded) return { text: ar ? "جاهز" : "Ready", cls: "up", raw: value };
     if (reviewer) {
-      if (key === "IDLE") return { text: ar ? "في وضع الانتظار" : "Standby", cls: "mu", raw: value };
-      if (key === "WAITING") return { text: ar ? "بانتظار المراجعة" : "Waiting", cls: "wa", raw: value };
-      if (key === "LOADING") return { text: ar ? "جارٍ تحميل المراجع" : "Loading reviewer", cls: "wa", raw: value };
-      if (key === "REVIEWING") return { text: ar ? "يراجع الآن" : "Reviewing", cls: "up", raw: value };
-      if (key === "COMPLETE") return { text: ar ? "اكتملت المراجعة" : "Review complete", cls: "up", raw: value };
-      if (key === "DEFERRED") return { text: ar ? "مؤجل لحماية الذاكرة" : "Deferred (memory)", cls: "wa", raw: value };
-      if (key === "UNAVAILABLE") return { text: ar ? "غير متاح" : "Unavailable", cls: "down", raw: value };
-      if (key === "ERROR") return { text: ar ? "خطأ في المراجع" : "Reviewer error", cls: "down", raw: value };
+      if (key === "IDLE") return { text: ar ? "في وضع الانتظار" : "Standby", cls: "mu", pulse: false, raw: value };
+      if (key === "WAITING" || key === "QUEUED") return { text: ar ? "بانتظار المراجعة" : "Waiting for review", cls: "off", pulse: true, raw: value };
+      if (key === "LOADING" || key === "INITIALIZING") return { text: ar ? "جارٍ تحميل المراجع" : "Loading reviewer", cls: "off", pulse: true, raw: value };
+      if (key === "REVIEWING" || key === "GENERATING" || key === "RUNNING") return { text: ar ? "يراجع الآن" : "Reviewing now", cls: "on", pulse: true, raw: value };
+      if (key === "COMPLETE" || key === "COMPLETED") return { text: ar ? "اكتملت المراجعة" : "Review complete", cls: "on", pulse: false, raw: value };
+      if (key === "DEFERRED") return { text: ar ? "مؤجل لحماية الذاكرة" : "Deferred (memory)", cls: "off", pulse: false, raw: value };
+      if (key === "UNAVAILABLE" || key === "NOT_INSTALLED") return { text: ar ? "غير متاح" : "Unavailable", cls: "bad", pulse: false, raw: value };
+      if (key === "ERROR" || key === "FAILED") return { text: ar ? "خطأ في المراجع" : "Reviewer error", cls: "bad", pulse: false, raw: value };
+      return { text: value === "UNKNOWN" ? (ar ? "الحالة غير معروفة" : "Status unknown") : value, cls: "mu", pulse: false, raw: value };
     }
-    if (/^(READY|LOADED|ACTIVE|RUNNING)$/.test(key)) return { text: ar ? "جاهز" : "Ready", cls: "up", raw: value };
-    if (/NOT[_ -]?LOADED|UNLOADED|NOT[_ -]?READY|MISSING|IDLE/.test(key)) return { text: ar ? "غير محمّل" : "Not loaded", cls: "off", raw: value };
-    if (/DOWNLOADING|IMPORTING|PREPAR|INITIALIZ|LOADING/.test(key)) return { text: ar ? "قيد التهيئة" : "Preparing", cls: "wa", raw: value };
-    if (/ERROR|FAIL|NOT_FOUND|UNAVAILABLE/.test(key)) return { text: ar ? "غير متاح" : "Unavailable", cls: "down", raw: value };
-    return { text: value === "UNKNOWN" ? (ar ? "غير معروف" : "Unknown") : value, cls: "mu", raw: value };
+    if (/GENERATING|INFERENCE|RUNNING|ACTIVE/.test(key)) return { text: ar ? "يولّد الآن" : "Generating", cls: "on", pulse: true, raw: value };
+    if (/STOPPING|CANCELLING|CANCELING/.test(key)) return { text: ar ? "جارٍ الإيقاف" : "Stopping", cls: "off", pulse: true, raw: value };
+    if (/LOADING|INITIALIZ|PREPAR|VERIFYING|DOWNLOADING|IMPORTING/.test(key)) return { text: ar ? "جارٍ التحميل والتهيئة" : "Loading / preparing", cls: "off", pulse: true, raw: value };
+    if (/^(READY|LOADED)$/.test(key)) return { text: ar ? "جاهز" : "Ready", cls: "on", pulse: false, raw: value };
+    if (/NOT[_ -]?LOADED|UNLOADED|NOT[_ -]?READY|MISSING|NOT_INSTALLED/.test(key)) return { text: ar ? "غير محمّل" : "Not loaded", cls: "off", pulse: false, raw: value };
+    if (/ERROR|FAIL|NOT_FOUND|UNAVAILABLE/.test(key)) return { text: ar ? "غير متاح" : "Unavailable", cls: "bad", pulse: false, raw: value };
+    if (loaded) return { text: ar ? "محمّل — الحالة غير مؤكدة" : "Loaded · state unconfirmed", cls: "off", pulse: false, raw: value };
+    return { text: value === "UNKNOWN" ? (ar ? "غير معروف" : "Unknown") : value, cls: "mu", pulse: false, raw: value };
   }
   function row(dot, title, sub, val, cls) {
     return '<div class="hl"><i class="st ' + dot + '"></i><div class="m"><b>' + title + "</b><small>" + sub + '</small></div><b class="num ' + (cls || "") + '">' + val + "</b></div>";
@@ -133,8 +136,8 @@
       var rModel = modelState(client.reviewer_state, false, true, ar);
       var pState = pModel.text, rState = rModel.text;
       var modelQuick = '<div class="sec"><div class="h"><b>' + (ar ? "\u0646\u0645\u0627\u0630\u062c \u0627\u0644\u062a\u062d\u0644\u064a\u0644 \u0627\u0644\u0645\u062d\u0644\u064a\u0629" : "Local analysis models") + '</b><span class="mu" style="font-size:11px">' + (qwen.enabled === false ? (ar ? "\u0645\u062a\u0648\u0642\u0641" : "Disabled") : qwen.enabled === true ? (ar ? "\u0645\u0641\u0639\u0651\u0644" : "Enabled") : client.native_bridge ? (ar ? "\u062c\u0633\u0631 \u0623\u0646\u062f\u0631\u0648\u064a\u062f \u0645\u062a\u0635\u0644" : "Android bridge connected") : (ar ? "\u0627\u0644\u062d\u0627\u0644\u0629 \u063a\u064a\u0631 \u0645\u062a\u0627\u062d\u0629" : "Status unavailable")) + '</span></div><div class="card model-stack">' +
-        '<div class="model-card"><div class="model-mark gguf">' + Q.icon("cpu") + '</div><div class="model-meta"><b>Qwen3.5-2B</b><small>GGUF / Primary analysis</small></div><span class="sc ' + pModel.cls + '"><i class="dot"></i>' + Q.esc(pState) + '</span></div>' +
-        '<div class="model-card"><div class="model-mark mlc">' + Q.icon("scan") + '</div><div class="model-meta"><b>Qwen3-0.6B</b><small>MLC / Internal review</small></div><span class="sc ' + rModel.cls + '"><i class="dot"></i>' + Q.esc(rState) + '</span></div></div></div>';
+        '<div class="model-card"><div class="model-mark gguf">' + Q.icon("cpu") + '</div><div class="model-meta"><b>Qwen3.5-2B</b><small>GGUF / Primary analysis</small></div><span class="sc ' + pModel.cls + (pModel.pulse ? ' live' : '') + '" role="status" aria-live="polite" title="' + Q.esc(pModel.raw) + '"><i class="dot"></i>' + Q.esc(pState) + '</span></div>' +
+        '<div class="model-card"><div class="model-mark mlc">' + Q.icon("scan") + '</div><div class="model-meta"><b>Qwen3-0.6B</b><small>MLC / Internal review</small></div><span class="sc ' + rModel.cls + (rModel.pulse ? ' live' : '') + '" role="status" aria-live="polite" title="' + Q.esc(rModel.raw) + '"><i class="dot"></i>' + Q.esc(rState) + '</span></div></div></div>';
       var html = modelQuick +
         '<div class="sec">' + Q.head("cpu", Q.t("ai_status"), null) + '<div class="card">' +
         row(!Q.S.online ? "bad" : st.paused ? "off" : st.running ? "on" : "bad", Q.t("analysis"), Q.esc(st.paused ? Q.t("al_paused_x") : Q.t("analysis_x")), st.paused ? Q.t("paused") : st.running ? Q.t("running") : Q.t("offline")) +
@@ -190,7 +193,7 @@
       function modelCard(mark, title, kind, state, detail, review) {
         return '<div class="model-card"><div class="model-mark ' + kind + '">' + mark + '</div><div class="model-meta"><b>' + title + '</b><small>' + detail + '</small>' +
           (review ? '<small>' + (ar ? "آخر مراجعة: " : "Last review: ") + Q.esc(review) + '</small>' : '') +
-          '</div><span class="sc ' + state.cls + '"><i class="dot"></i>' + Q.esc(state.text) + '</span></div>';
+          '</div><span class="sc ' + state.cls + (state.pulse ? ' live' : '') + '" role="status" aria-live="polite" title="' + Q.esc(state.raw || state.text) + '"><i class="dot"></i>' + Q.esc(state.text) + '</span></div>';
       }
       var primaryState = modelState(client.model_state, !!client.loaded, false, ar);
       var reviewerState = modelState(client.reviewer_state, false, true, ar);
