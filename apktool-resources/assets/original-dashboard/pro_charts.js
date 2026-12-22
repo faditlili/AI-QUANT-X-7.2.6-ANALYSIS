@@ -271,7 +271,8 @@
     items.forEach(function (it, i) {
       var R = 84 - i * 21, pct = Math.max(0, Math.min(100, Number(it.pct) || 0));
       var a = Math.PI * (1 - pct / 100), dx = cx + R * Math.cos(a), dy = cy - R * Math.sin(a);
-      var lx = Math.max(14, Math.min(186, cx + (R + 15) * Math.cos(a))), ly = Math.max(10, cy - (R + 15) * Math.sin(a) + 3);
+      // Keep percentage labels fully inside the SVG viewBox, including small slices near the edges.
+      var lx = Math.max(20, Math.min(180, cx + (R + 15) * Math.cos(a))), ly = Math.max(12, Math.min(104, cy - (R + 15) * Math.sin(a) + 3));
       var d = "M " + (cx - R) + " " + cy + " A " + R + " " + R + " 0 0 1 " + (cx + R) + " " + cy;
       out += '<path class="tk" stroke-width="13" d="' + d + '"/>';
       if (pct < 0.5) return;                                // an empty arc draws nothing (a zero dash with round caps paints a dot)
