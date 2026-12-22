@@ -55,8 +55,14 @@
   Q.every = async function (key, ms, fn) {
     var now = Date.now();
     if (Q._last[key] && now - Q._last[key] < ms) return;
-    Q._last[key] = now;
-    try { await fn(); } catch (e) { Q.S.err = String(e && e.message || e); }
+    try {
+      await fn();
+      Q._last[key] = Date.now();
+    } catch (e) {
+      // Failed requests remain immediately retryable on the next refresh.
+      delete Q._last[key];
+      Q.S.err = String(e && e.message || e);
+    }
   };
   function csrfCookie() {
     var m = document.cookie.match(/(?:^|;\s*)dash_csrf=([^;]*)/);
@@ -70,7 +76,25 @@
     if (["POST", "PUT", "PATCH", "DELETE"].indexOf(method) >= 0) {
       request.headers = Object.assign({}, request.headers || {}, { "X-CSRF-Token": csrfCookie() });
     }
-    var r = await fetch(path, request);
+    // Bound dashboard requests so a stalled endpoint cannot freeze the refresh cycle.
+    var timeoutMs = Number(request.timeoutMs);
+    if (!isFinite(timeoutMs) || timeoutMs <= 0) timeoutMs = 20000;
+    delete request.timeoutMs;
+    var controller = null, timer = null;
+    if (typeof AbortController === "function" && !request.signal) {
+      controller = new AbortController();
+      request.signal = controller.signal;
+      timer = setTimeout(function () { controller.abort(); }, timeoutMs);
+    }
+    var r;
+    try {
+      r = await fetch(path, request);
+    } catch (e) {
+      if (e && e.name === "AbortError") throw new Error("Request timed out after " + Math.round(timeoutMs / 1000) + "s");
+      throw e;
+    } finally {
+      if (timer != null) clearTimeout(timer);
+    }
     if (r.status === 401) { location.href = "/login"; throw new Error("unauthorized"); }
     var j = null;
     try { j = await r.json(); } catch (e) {}
@@ -437,7 +461,8 @@
     root.className = "vin";
     Q.views[tab].mount(root);
     try { window.scrollTo(0, 0); } catch (e) {}
-    Q._busy = false;
+    // Do not release an in-flight refresh here: it may still own requests
+    // started for the previous view. Its completion repaints the current view.
     await Q.refresh();
   };
   Q.start = function () {
