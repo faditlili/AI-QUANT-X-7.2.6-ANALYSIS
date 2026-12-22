@@ -151,7 +151,7 @@
       var comp = st.compass || {}, br = ov.breadth;
       Q.paint("ov-h5", Q.head("markets", Q.t("market"), "markets"));
       Q.paint("ov-mkt",
-        '<div class="h"><span class="lbl">' + Q.t("last_scan") + '</span><span class="mu num">' + (st.last_scan ? Q.dur(ov.now - st.last_scan) + " " + Q.t("ago") : "-") + "</span></div>" +
+        '<div class="h"><span class="lbl">' + Q.t("last_scan") + '</span><span class="mu num">' + (st.last_scan ? Q.ago(st.last_scan) : "-") + "</span></div>" +
         '<div class="chips">' + ["spot", "futures"].map(function (s) {
           var c = comp[s] || "NEUTRAL", k = c === "BULLISH" ? "up" : c === "BEARISH" ? "down" : "flat";
           return '<span class="chip ' + k + '">' + s + " &middot; " + Q.esc(Q.t(c.toLowerCase())) + "</span>";
