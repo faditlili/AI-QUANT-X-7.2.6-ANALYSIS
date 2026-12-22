@@ -189,7 +189,7 @@
       if (lb) {
         var labelWidth = g.measureText(lb).width;
         var labelStep = Math.max(1, Math.ceil((labelWidth + 6) / Math.max(1, slot * 0.9)));
-        if (i === 0 || i === n - 1 || i % labelStep === 0) {
+        if (i % labelStep === 0) {
           g.fillText(lb, cx - labelWidth / 2, h - 5);
         }
       }
